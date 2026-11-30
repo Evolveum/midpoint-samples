@@ -613,7 +613,7 @@
                                 def longDate
                                 if(validTo!=null){
                                     def gc = validTo.toGregorianCalendar()
-                                    def offset = 11644560000000
+                                    def offset = 11644473600000
                                     longDate = (gc.getTimeInMillis() + offset)*10000
                                 }
                                 else {
@@ -1606,7 +1606,7 @@
                                 def longDate
                                 if(validTo!=null){
                                     def gc = validTo.toGregorianCalendar()
-                                    def offset = 11644560000000
+                                    def offset = 11644473600000
                                     longDate = (gc.getTimeInMillis() + offset)*10000
                                 }
                                 else {
